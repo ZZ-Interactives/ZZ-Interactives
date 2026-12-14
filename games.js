@@ -65,6 +65,7 @@ const GAMES = [
   { title: "Summer Rider", category: "Racing", user: "zz126j", repo: "SummerRider", url: "games/summerrider/", image: "covers/summer-rider.jpg" },
   { title: "Stunt Car Extreme", category: "Racing", repo: "Stunt-Car-Extreme", url: "https://zz-games.github.io/Stunt-Car-Extreme/", image: "covers/stunt-car-extreme.jpg", new: true, tags: "stunt car ramps driving" },
   { title: "Snow Rider", category: "Racing", user: "zz126j", repo: "SnowRider", url: "games/snowrider/", image: "covers/snow-rider.jpg" },
+  { title: "Minion Rush", category: "Arcade", repo: "minion-rush", url: "https://zz-games.github.io/minion-rush/", image: "covers/minion-rush.jpg", new: true, tags: "minion rush despicable me runner" },
   { title: "Ragdoll Archers", category: "Action", repo: "RagdollArchers", url: "games/ragdollarchers/", image: "covers/ragdoll-archers.jpg" },
   { title: "Rooftop Run", category: "Arcade", repo: "Rooftop-Run", url: "games/rooftop-run/", image: "covers/rooftop-run.jpg" },
   { title: "Fortzone Battle Royale", category: "Action", repo: "", url: "games/fortzone/", image: "covers/fortzone.jpg", new: true, tags: "fortzone fortnite battle royale shooter fps" },
@@ -147,7 +148,6 @@ const GAMES = [
   { title: "GoTet.io", category: "Arcade", repo: "GoTetIO", url: "games/gotet-io/", image: "covers/gotet-io.jpg?v=3", new: true },
   { title: "Dots.io", category: "Arcade", repo: "DotsIO", url: "games/dots-io/", image: "covers/dots-io.jpg", new: true },
   { title: "ZZ Chess", category: "Puzzle", repo: "ZZ-Chess", url: "games/zz-chess/", image: "covers/zz-chess.jpg?v=2", new: true, tags: "chess board strategy 2 player ai" },
-  { title: "Minion Rush", category: "Action", repo: "", url: "", locked: true, tags: "minion rush despicable me runner" },
 
   // No link yet — add a url (or repo) and remove the // to put these on the site
   // { title: "Henry Stickman", category: "Action", repo: "", url: "", image: "covers/henry-stickman.jpg" },
